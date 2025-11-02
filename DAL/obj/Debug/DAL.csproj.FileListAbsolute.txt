@@ -1,0 +1,15 @@
+D:\Inventory Tracker API\DAL\bin\Debug\DAL.dll.config
+D:\Inventory Tracker API\DAL\bin\Debug\DAL.dll
+D:\Inventory Tracker API\DAL\bin\Debug\DAL.pdb
+D:\Inventory Tracker API\DAL\bin\Debug\EntityFramework.dll
+D:\Inventory Tracker API\DAL\bin\Debug\EntityFramework.SqlServer.dll
+D:\Inventory Tracker API\DAL\bin\Debug\EntityFramework.xml
+D:\Inventory Tracker API\DAL\bin\Debug\EntityFramework.SqlServer.xml
+D:\Inventory Tracker API\DAL\obj\Debug\DAL.csproj.AssemblyReference.cache
+D:\Inventory Tracker API\DAL\obj\Debug\DAL.csproj.CoreCompileInputs.cache
+D:\Inventory Tracker API\DAL\obj\Debug\DAL.csproj.Up2Date
+D:\Inventory Tracker API\DAL\obj\Debug\DAL.dll
+D:\Inventory Tracker API\DAL\obj\Debug\DAL.pdb
+D:\Inventory Tracker API\DAL\obj\Debug\DAL.Migrations.AddTables.resources
+D:\Inventory Tracker API\DAL\obj\Debug\DAL.csproj.GenerateResource.cache
+D:\Inventory Tracker API\DAL\obj\Debug\DAL.Migrations.InsertData.resources

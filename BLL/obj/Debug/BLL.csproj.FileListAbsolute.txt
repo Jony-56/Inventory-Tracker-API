@@ -1,0 +1,14 @@
+D:\Inventory Tracker API\BLL\bin\Debug\BLL.dll
+D:\Inventory Tracker API\BLL\bin\Debug\BLL.pdb
+D:\Inventory Tracker API\BLL\bin\Debug\AutoMapper.dll
+D:\Inventory Tracker API\BLL\bin\Debug\DAL.dll
+D:\Inventory Tracker API\BLL\bin\Debug\EntityFramework.dll
+D:\Inventory Tracker API\BLL\bin\Debug\DAL.pdb
+D:\Inventory Tracker API\BLL\bin\Debug\DAL.dll.config
+D:\Inventory Tracker API\BLL\bin\Debug\AutoMapper.xml
+D:\Inventory Tracker API\BLL\bin\Debug\EntityFramework.xml
+D:\Inventory Tracker API\BLL\obj\Debug\BLL.csproj.AssemblyReference.cache
+D:\Inventory Tracker API\BLL\obj\Debug\BLL.csproj.CoreCompileInputs.cache
+D:\Inventory Tracker API\BLL\obj\Debug\BLL.csproj.Up2Date
+D:\Inventory Tracker API\BLL\obj\Debug\BLL.dll
+D:\Inventory Tracker API\BLL\obj\Debug\BLL.pdb
